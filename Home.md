@@ -1,6 +1,6 @@
 Welcome to the rgb-pacman wiki!
 
-This is an Arduino based project for a simple dungeon crawl that uses a 8x8 RGB matrix as a display.
+This is an Arduino based project for a simple pacman game that uses a 8x8 RGB matrix as a display.
 
 ![Image of Matrix Board](http://www.stolistic.com/github/matrix.jpg)
 
